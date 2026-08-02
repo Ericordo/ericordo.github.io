@@ -58,6 +58,13 @@
       object-fit: cover;
     }
 
+    /* Transparent logos shown as an app-icon tile on a white background */
+    .app img.tile {
+      background: #fff;
+      object-fit: contain;
+      padding: 5px;
+    }
+
     .app .name { font-weight: 700; font-size: 1.15rem; }
     .app .desc { color: rgba(255, 255, 255, 0.66); font-size: 0.95rem; }
 
@@ -87,6 +94,14 @@
         <span>
           <span class="name">ViceGuard</span><br />
           <span class="desc">Security &amp; theft prevention app.</span>
+        </span>
+      </a>
+
+      <a class="app" href="coklico/index.html">
+        <img class="tile" src="coklico/logo.png" alt="Coklico icon" />
+        <span>
+          <span class="name">Coklico</span><br />
+          <span class="desc">The classic daisy game: she loves me, she loves me not.</span>
         </span>
       </a>
     </div>
