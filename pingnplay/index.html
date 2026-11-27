@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PingNPlay — Find ping pong spots and players near you</title>
-  <meta name="description" content="PingNPlay is an iOS app to discover ping pong spots near you, save your favorites, submit new locations, check in, and connect with other players." />
+  <meta name="description" content="PingNPlay is a free iOS app to discover ping pong spots near you, check in, see who's playing now, connect with other players, and keep score of your matches." />
   <link rel="icon" type="image/png" href="icon.png" />
   <style>
     :root {
@@ -100,18 +100,16 @@
       font-size: 0.95rem;
     }
 
-    /* Sign-in note */
-    .signin {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px 24px;
-      margin: 8px 0 40px;
-      text-align: center;
-    }
+    /* App Store button */
+    .cta { text-align: center; margin: 24px 0 0; }
 
-    .signin h2 { margin: 0 0 8px; font-size: 1.15rem; }
-    .signin p { margin: 0; color: var(--muted); }
+    .store { display: inline-block; }
+
+    .store img {
+      display: block;
+      height: 54px;
+      width: auto;
+    }
 
     /* Footer */
     footer {
@@ -162,51 +160,59 @@
       <p class="tagline">Find ping pong spots and players near you.</p>
     </header>
 
+    <div class="cta">
+      <a class="store" href="https://apps.apple.com/app/id6746770412">
+        <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" />
+      </a>
+    </div>
+
     <p class="intro">
       PingNPlay is a free iOS app for table tennis players. Discover places to play around you,
-      keep your favorite spots close, add missing venues to the map, and connect with other
-      players in your area.
+      see who's playing right now, connect with the players you meet, and help keep the map of
+      tables up to date.
     </p>
 
     <section class="features" aria-label="Features">
       <div class="feature">
         <div class="emoji">📍</div>
         <h3>Discover spots</h3>
-        <p>Browse ping pong tables and venues near you, with photos, table counts, and condition details.</p>
-      </div>
-      <div class="feature">
-        <div class="emoji">⭐️</div>
-        <h3>Save favorites</h3>
-        <p>Bookmark the spots you love so you can find them again in a tap.</p>
-      </div>
-      <div class="feature">
-        <div class="emoji">➕</div>
-        <h3>Submit new locations</h3>
-        <p>Spotted a table that isn't on the map yet? Add it and help grow the community.</p>
+        <p>Browse ping pong tables and venues near you, with photos, table counts and condition details. Search by name or filter by area.</p>
       </div>
       <div class="feature">
         <div class="emoji">🏓</div>
-        <h3>Check in &amp; connect</h3>
-        <p>Check in where you're playing and see other players around you.</p>
+        <h3>Check in</h3>
+        <p>Let others know you're at a table. See who's checked in at a spot before you head over.</p>
+      </div>
+      <div class="feature">
+        <div class="emoji">🤝</div>
+        <h3>Connect with players</h3>
+        <p>Pick a username, find players by their handle, and send connection requests to the people you play with.</p>
+      </div>
+      <div class="feature">
+        <div class="emoji">🟢</div>
+        <h3>Playing now</h3>
+        <p>See which of your connections are playing right now, grouped by spot, and who's at your regular tables.</p>
+      </div>
+      <div class="feature">
+        <div class="emoji">🔔</div>
+        <h3>Notifications</h3>
+        <p>Get notified when someone sends you a request, accepts yours, or a connection checks in.</p>
+      </div>
+      <div class="feature">
+        <div class="emoji">🔢</div>
+        <h3>Keep score</h3>
+        <p>Track your match with the built-in scoreboard and follow the score from a Live Activity on your Lock Screen.</p>
+      </div>
+      <div class="feature">
+        <div class="emoji">➕</div>
+        <h3>Add and fix spots</h3>
+        <p>Add a table that isn't on the map yet, or report a spot whose details are wrong or that no longer exists.</p>
       </div>
       <div class="feature">
         <div class="emoji">🧭</div>
         <h3>Navigate there</h3>
         <p>Open directions to any spot in Apple Maps or Google Maps.</p>
       </div>
-      <div class="feature">
-        <div class="emoji">👤</div>
-        <h3>Your profile</h3>
-        <p>Set up a player profile with your name, photo, level, and preferred area.</p>
-      </div>
-    </section>
-
-    <section class="signin">
-      <h2>Sign in with Google or Apple</h2>
-      <p>
-        Create your account securely with Google Sign-In or Sign in with Apple. We only use your
-        basic profile (name and email) to set up and protect your account, nothing more.
-      </p>
     </section>
 
     <footer>
